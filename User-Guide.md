@@ -1,10 +1,11 @@
 **Welcome to the drq_project2022 User Guide**
 
 When the user opens the application they will be greeted with the home page of the application that greets you with the title of the app "Mechanics Journal", the locale date and time.
+
 **1.** The user can navigate through the app with the navbar at the top of the application.
-   Their choices are, Home(to go back to the home page), Current Jobs(Will list all the current jobs the 
-   mechanics have to do), Add Job(Which will allow a user/mechanic add a new job to their list) and Buy 
-   Parts(Gives the user two websites where parts/items can be purchased.)
+       Their choices are, Home(to go back to the home page), Current Jobs(Will list all the current jobs the 
+       mechanics have to do), Add Job(Which will allow a user/mechanic add a new job to their list) and Buy 
+       Parts(Gives the user two websites where parts/items can be purchased.)
 
 **2.** If the user chooses Current Jobs, they are shown all the current jobs that have to be done. Along with 
        this each entry has a update button and delete button.
